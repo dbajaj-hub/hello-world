@@ -1,2 +1,2 @@
 # hello-world
-This repository is for practicing the GitHub Flow
+My name is Devina and I'm a student at the University of Notre Dame, studying Business Analytics and Anthropolgy
